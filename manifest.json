@@ -1,0 +1,10 @@
+{
+  "product": "VUSTA CONNECT Platform prototype",
+  "artifact_type": "responsive web prototype",
+  "created_date": "2026-08-09",
+  "design_system": "VUSTA CONNECT / ETV adapted",
+  "source_content": ["Sơ đồ tổng thể 11 cấu phần", "Sơ đồ định vị kiến trúc chuẩn hóa"],
+  "features": ["11 component explorer", "value-chain filter", "platform search", "component detail dialog", "responsive navigation"],
+  "quality_checks": ["Vietnamese diacritics", "semantic structure", "keyboard controls", "responsive layout", "build validation"],
+  "uncertainties": ["Operational metrics are demonstration data and must be replaced before production", "Official VUSTA logo asset was not embedded"]
+}
